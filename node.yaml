@@ -1,0 +1,11 @@
+name: lib-pick-npm-versions
+inputs:
+  - import: "@flownet/list-npm-versions"
+  - name: name
+    type: string
+    required: true
+    describe: Name of the package
+  - name: count
+    type: number
+    default: 2
+    describe: Number of major versions to pick latest from

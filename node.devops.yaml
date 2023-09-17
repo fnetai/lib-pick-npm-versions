@@ -1,0 +1,10 @@
+targets:
+  - name: npm
+    enabled: true
+    deploy:
+      params:
+        name: "@flownet/lib-pick-npm-versions"
+        version: 0.1.3
+    build:
+      id: 22462fa5-a420-4874-84ce-ed00486529c6
+      ts: 1694913525797
