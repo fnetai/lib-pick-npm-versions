@@ -7,7 +7,7 @@ targets:
           enabled: true
           name: fnet-pick-npm-versions
         name: "@flownet/lib-pick-npm-versions"
-        version: 0.1.5
+        version: 0.1.7
     build:
-      id: 5758a6d6-a235-43fc-ab9f-7844958599f4
-      ts: 1695316171023
+      id: ctjJqZCA8MwP6f5N45Stu7qq
+      ts: 1696500662461

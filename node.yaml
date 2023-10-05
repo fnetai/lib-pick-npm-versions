@@ -1,4 +1,6 @@
 name: lib-pick-npm-versions
+features:
+  terser: true
 inputs:
   - import: "@flownet/list-npm-versions"
   - name: name
