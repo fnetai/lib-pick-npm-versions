@@ -1,13 +1,7 @@
 targets:
   - name: npm
     enabled: true
-    deploy:
-      params:
-        bin:
-          enabled: true
-          name: fnet-pick-npm-versions
-        name: "@flownet/lib-pick-npm-versions"
-        version: 0.1.12
-    build:
-      id: j8QJIqReOAmOxUU08RB6IO1-
-      ts: 1696559215491
+    params:
+      bin: fnet-pick-npm-versions
+      name: "@flownet/lib-pick-npm-versions"
+      version: 0.1.13

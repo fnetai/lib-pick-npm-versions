@@ -1,12 +1,19 @@
 name: lib-pick-npm-versions
+
+npm::name: "@flownet/lib-pick-npm-versions"
+s::repo.url: https://gitlab.com/fnetai/lib-pick-npm-versions.git
+
 features:
   terser: true
+  rollup:
+    iife: false
+
 inputs:
-  - import: "@flownet/list-npm-versions"
   - name: name
     type: string
     required: true
     describe: Name of the package
+
   - name: count
     type: number
     default: 2
