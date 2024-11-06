@@ -1,0 +1,7 @@
+npm-publish:
+  type: npm
+  enabled: true
+  version: 0.1.14
+  params:
+    bin: fnet-npm-pick-versions
+    name: "@fnet/npm-pick-versions"

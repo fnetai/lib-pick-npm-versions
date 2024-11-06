@@ -1,7 +1,0 @@
-targets:
-  - name: npm
-    enabled: true
-    params:
-      bin: fnet-pick-npm-versions
-      name: "@flownet/lib-pick-npm-versions"
-      version: 0.1.13

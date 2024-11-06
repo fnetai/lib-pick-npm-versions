@@ -1,4 +1,4 @@
-import listNpmVersions from "@flownet/lib-list-npm-versions";
+import listNpmVersions from "@fnet/npm-list-versions";
 
 export default async ({
     name,

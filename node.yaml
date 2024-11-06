@@ -1,20 +1,10 @@
 name: lib-pick-npm-versions
 
-npm::name: "@flownet/lib-pick-npm-versions"
+npm::name: "@fnet/npm-pick-versions"
 s::repo.url: https://gitlab.com/fnetai/lib-pick-npm-versions.git
 
+input: g::file://./fnet/input.yaml
+
 features:
-  terser: true
-  rollup:
-    iife: false
-
-inputs:
-  - name: name
-    type: string
-    required: true
-    describe: Name of the package
-
-  - name: count
-    type: number
-    default: 2
-    describe: Number of major versions to pick latest from
+  app: false
+  iife: false

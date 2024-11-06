@@ -1,19 +1,18 @@
-# @flownet/lib-pick-npm-versions
+# @fnet/npm-pick-versions
 
-The @flownet/lib-pick-npm-versions project is a utility tool for Node.js developers that gives a simplified way of tracking and managing different versions of Node.js packages in a project. It does this by automatically fetching a list of the available versions of a given NPM package, then extracting a certain number of its most recent versions. 
+This project provides a simple utility for selecting and organizing a limited number of versions of an npm package. It retrieves the latest versions of a specified npm package and allows you to generate version ranges based on patch, minor, and major updates. This can be particularly useful for developers who need to manage dependencies with specific version restrictions.
 
-## Functionality
+## How It Works
 
-This module consists of a single function, which interacts with the @flownet/lib-list-npm-versions library to fetch the version list for a specific NPM package. The user specifies the package by name and, optionally, the number of versions they wish to retrieve.
+The utility operates by first retrieving a list of versions for a given npm package using `@fnet/npm-list-versions`. It then selects a specified number of recent versions and constructs version ranges that can be used to define compatible dependency versions. The ranges are categorized into patch, minor, and major groups, offering flexible options for dependency management.
 
-The function then extracts the specified number of latest versions from the fetched list, and it constructs three different variations of SemVer (Semantic Versioning) ranges: patch, minor, and major.
+## Key Features
 
-**Patch Range**: A range constructed from the full version numbers, using the caret (^) symbol to allow updates that do not modify the leftmost non-zero digit in the version. For instance, for a version number 1.2.3, any version that increments the patch version (e.g. 1.2.4, 1.2.5, etc.) is allowed.
+- Fetches the latest versions of a specified npm package.
+- Allows specification of how many recent versions to consider.
+- Generates version ranges for patch, minor, and major updates.
+- Simplifies version management for npm package dependencies.
 
-**Minor Range**: A range constructed from the major and minor numbers of the versions. It allows updates that increment the minor and patch versions. For instance, for a version number 1.2.3, any version that increments the minor or patch number (e.g. 1.3.0 or 1.2.4) is allowed.
+## Conclusion
 
-**Major Range**: A range that allows updates incrementing any level of the version number (major, minor, or patch). For instance, for a version 1.2.3, any newer version (e.g., 2.0.0, 1.3.0, or 1.2.4) is allowed.
-
-The generated version ranges permit developers to manage their package dependencies efficiently, by defining the types of updates the packages are allowed to undergo.
-
-Finally, the function returns an object containing arrays of the chosen versions, and strings of the patch, minor, and major version ranges.
+The `@fnet/npm-pick-versions` tool is useful for developers needing to maintain npm package dependencies efficiently by providing structured version range information. It helps in managing which versions of a package can be used, ensuring compatibility and stability in projects without the overhead of manually tracking each version update.
