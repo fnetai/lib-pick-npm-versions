@@ -1,7 +1,7 @@
 name: lib-pick-npm-versions
 
 npm::name: "@fnet/npm-pick-versions"
-s::repo.url: https://gitlab.com/fnetai/lib-pick-npm-versions.git
+s::repo.url: https://github.com/fnetai/lib-pick-npm-versions.git
 
 input: g::file://./fnet/input.yaml
 
