@@ -80,8 +80,10 @@ with a cache and asks with `count: 1`. It writes `minorRange` as the version of:
   `@fnet/parse-imports-js`;
 - each dependency or dev dependency the build adds without a version.
 
-The cache is `.workspace/.cache/<hash>.json`, one file per package and count. A build asks
-npm once per package; delete `.workspace/.cache` to ask again.
+The cache is `.workspace/<name>/.cache/<hash>.json` (`.workspace/bun/.cache/` by default), one
+file per package and count. The first build asks npm, and later builds keep that choice; run
+`fnode build --update` or `fnet build --update` to ask again. Up to the CLI 1.72 the cache was in
+`.workspace/.cache/`; the first build of 1.73.0 or later carries it over.
 
 ### A new major comes with a new build
 
