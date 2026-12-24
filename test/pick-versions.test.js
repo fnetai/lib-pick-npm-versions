@@ -1,5 +1,5 @@
 import { test, expect, afterEach } from 'bun:test';
-import pickVersions from '../.workspace/dist/default/esm/index.js';
+import pickVersions from '../.workspace/bun/dist/default/esm/index.js';
 
 // The registry document of a made-up package (read by @fnet/npm-list-versions, through fetch).
 const VERSIONS = ['1.0.0', '2.1.0', '1.2.3', '2.0.0', '2.1.1', '3.0.0-beta.1', '1.2.4', '0.9.0'];

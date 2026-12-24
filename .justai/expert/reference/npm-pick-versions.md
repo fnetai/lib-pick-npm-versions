@@ -101,9 +101,9 @@ dependencies:
 ## Build, test and run
 
 ```sh
-fnode build          # builds .workspace/dist (esm, cjs and the cli)
+fnode build          # builds .workspace/bun/dist (esm, cjs and the cli)
 bun test test        # test/pick-versions.test.js
-bun .workspace/dist/cli/esm/index.js --name nunjucks --count 1
+bun .workspace/bun/dist/cli/esm/index.js --name nunjucks --count 1
 ```
 
 The test gives `fetch` a made-up registry answer (read through `@fnet/npm-list-versions`) and
