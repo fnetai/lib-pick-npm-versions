@@ -1,7 +1,7 @@
 npm-publish:
   type: npm
   enabled: true
-  version: 0.1.14
+  version: 0.1.15
   params:
     bin:
       - fnet-npm-pick-versions
